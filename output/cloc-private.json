@@ -1,26 +1,26 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.90218091011047,
-  "n_files"            : 4181,
-  "n_lines"            : 886657,
-  "files_per_second"   : 605.750567023761,
-  "lines_per_second"   : 128460.411505761},
+  "elapsed_seconds"    : 8.45779490470886,
+  "n_files"            : 4183,
+  "n_lines"            : 887634,
+  "files_per_second"   : 494.573354772545,
+  "lines_per_second"   : 104948.631410512},
 "TypeScript" :{
   "nFiles": 1141,
   "blank": 13658,
   "comment": 21072,
   "code": 167069},
 "Python" :{
-  "nFiles": 861,
-  "blank": 30881,
-  "comment": 32230,
-  "code": 163658},
+  "nFiles": 862,
+  "blank": 30895,
+  "comment": 32271,
+  "code": 163741},
 "Java" :{
-  "nFiles": 1155,
-  "blank": 22443,
-  "comment": 22294,
-  "code": 97532},
+  "nFiles": 1156,
+  "blank": 22510,
+  "comment": 22517,
+  "code": 98081},
 "Svelte" :{
   "nFiles": 106,
   "blank": 4809,
@@ -167,10 +167,10 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 84652,
-  "comment": 225828,
-  "code": 576177,
-  "nFiles": 4181} }
+  "blank": 84733,
+  "comment": 226092,
+  "code": 576809,
+  "nFiles": 4183} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0
