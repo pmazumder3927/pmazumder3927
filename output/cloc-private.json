@@ -1,26 +1,26 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 8.45779490470886,
-  "n_files"            : 4183,
-  "n_lines"            : 887634,
-  "files_per_second"   : 494.573354772545,
-  "lines_per_second"   : 104948.631410512},
+  "elapsed_seconds"    : 6.98297500610352,
+  "n_files"            : 4187,
+  "n_lines"            : 889324,
+  "files_per_second"   : 599.60117232846,
+  "lines_per_second"   : 127356.033670847},
 "TypeScript" :{
-  "nFiles": 1141,
-  "blank": 13658,
-  "comment": 21072,
-  "code": 167069},
+  "nFiles": 1144,
+  "blank": 13737,
+  "comment": 20887,
+  "code": 168779},
 "Python" :{
   "nFiles": 862,
   "blank": 30895,
   "comment": 32271,
   "code": 163741},
 "Java" :{
-  "nFiles": 1156,
-  "blank": 22510,
-  "comment": 22517,
-  "code": 98081},
+  "nFiles": 1157,
+  "blank": 22515,
+  "comment": 22550,
+  "code": 98129},
 "Svelte" :{
   "nFiles": 106,
   "blank": 4809,
@@ -167,13 +167,7 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 84733,
-  "comment": 226092,
-  "code": 576809,
-  "nFiles": 4183} }
-
-One or more files took longer to process than expected.
-Try rerunning without timeout guards by adding  --timeout 0
-to your command line arguments.  See the documentation on
-the --timeout switch for more information.
-
+  "blank": 84817,
+  "comment": 225940,
+  "code": 578567,
+  "nFiles": 4187} }
