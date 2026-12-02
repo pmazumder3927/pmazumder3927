@@ -2,19 +2,19 @@
 
 <!-- TELEMETRY START -->
 <pre><code style="font-family: monospace; font-size: 14px;">
-2026-12-01 · telemetry
+2026-12-02 · telemetry
 
-  output        1,056,076 loc           public 45% · private 55%
-  past 7d       +45,126 / -7,677        net +37,449
-  lifetime      +46.0M / -6.1M
+  output        1,063,611 loc           public 45% · private 55%
+  past 7d       +193,031 / -160,650     net +32,381
+  lifetime      +46.2M / -6.3M
 
   recent focus (90d, by commits touching that language)
   ts      ████████████████████     81
-  py      ██████████████████··     52
-  js      ██████████████████··     47
-  svelte  █████████████████···     38
-  shell   ████████············      5
+  js      █████████████████···     40
+  py      █████████████████···     39
+  svelte  ███████████████·····     28
   java    ██████··············      3
+  shell   ██████··············      3
   tsx     ███·················      1
 
   peak hour     01:00 UTC               48% past sunset (20:00–06:00)

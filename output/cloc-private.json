@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.98297500610352,
-  "n_files"            : 4187,
-  "n_lines"            : 889324,
-  "files_per_second"   : 599.60117232846,
-  "lines_per_second"   : 127356.033670847},
+  "elapsed_seconds"    : 4.79917097091675,
+  "n_files"            : 4238,
+  "n_lines"            : 899818,
+  "files_per_second"   : 883.069185424425,
+  "lines_per_second"   : 187494.466326153},
 "TypeScript" :{
   "nFiles": 1144,
   "blank": 13737,
@@ -17,10 +17,10 @@
   "comment": 32271,
   "code": 163741},
 "Java" :{
-  "nFiles": 1157,
-  "blank": 22515,
-  "comment": 22550,
-  "code": 98129},
+  "nFiles": 1207,
+  "blank": 23754,
+  "comment": 24192,
+  "code": 105473},
 "Svelte" :{
   "nFiles": 106,
   "blank": 4809,
@@ -77,10 +77,10 @@
   "comment": 1277,
   "code": 2665},
 "Gradle" :{
-  "nFiles": 36,
-  "blank": 524,
-  "comment": 502,
-  "code": 2217},
+  "nFiles": 37,
+  "blank": 566,
+  "comment": 538,
+  "code": 2408},
 "GraphQL" :{
   "nFiles": 31,
   "blank": 105,
@@ -167,7 +167,7 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 84817,
-  "comment": 225940,
-  "code": 578567,
-  "nFiles": 4187} }
+  "blank": 86098,
+  "comment": 227618,
+  "code": 586102,
+  "nFiles": 4238} }
