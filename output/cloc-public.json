@@ -1,26 +1,26 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 9.80923700332642,
-  "n_files"            : 3552,
-  "n_lines"            : 602745,
-  "files_per_second"   : 362.107674510819,
-  "lines_per_second"   : 61446.6751894773},
+  "elapsed_seconds"    : 14.5987961292267,
+  "n_files"            : 3548,
+  "n_lines"            : 601273,
+  "files_per_second"   : 243.033738439359,
+  "lines_per_second"   : 41186.4783011974},
 "Java" :{
   "nFiles": 1699,
   "blank": 31697,
   "comment": 39426,
   "code": 151203},
 "JavaScript" :{
-  "nFiles": 79,
-  "blank": 4056,
-  "comment": 3293,
-  "code": 99014},
+  "nFiles": 80,
+  "blank": 4054,
+  "comment": 3282,
+  "code": 99017},
 "TypeScript" :{
-  "nFiles": 469,
-  "blank": 7885,
-  "comment": 12569,
-  "code": 87109},
+  "nFiles": 463,
+  "blank": 7792,
+  "comment": 12522,
+  "code": 85723},
 "Unity-Prefab" :{
   "nFiles": 525,
   "blank": 0,
@@ -126,16 +126,16 @@
   "blank": 0,
   "comment": 9,
   "code": 88},
+"SQL" :{
+  "nFiles": 3,
+  "blank": 15,
+  "comment": 56,
+  "code": 75},
 "JSON" :{
   "nFiles": 3,
   "blank": 0,
   "comment": 0,
   "code": 46},
-"SQL" :{
-  "nFiles": 2,
-  "blank": 8,
-  "comment": 38,
-  "code": 36},
 "Visual Studio Solution" :{
   "nFiles": 1,
   "blank": 1,
@@ -152,7 +152,7 @@
   "comment": 28,
   "code": 14},
 "SUM": {
-  "blank": 55325,
-  "comment": 69911,
-  "code": 477509,
-  "nFiles": 3552} }
+  "blank": 55237,
+  "comment": 69871,
+  "code": 476165,
+  "nFiles": 3548} }
