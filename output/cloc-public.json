@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 13.135537147522,
+  "elapsed_seconds"    : 19.4860179424286,
   "n_files"            : 3548,
   "n_lines"            : 601273,
-  "files_per_second"   : 270.106959475908,
-  "lines_per_second"   : 45774.5270137986},
+  "files_per_second"   : 182.079273994439,
+  "lines_per_second"   : 30856.6379121922},
 "Java" :{
   "nFiles": 1699,
   "blank": 31697,

@@ -1,16 +1,16 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.06302404403687,
-  "n_files"            : 4316,
-  "n_lines"            : 917724,
-  "files_per_second"   : 711.855992760724,
-  "lines_per_second"   : 151364.070690533},
+  "elapsed_seconds"    : 8.88021302223206,
+  "n_files"            : 4317,
+  "n_lines"            : 919207,
+  "files_per_second"   : 486.136986713289,
+  "lines_per_second"   : 103511.818657809},
 "TypeScript" :{
-  "nFiles": 1206,
-  "blank": 14567,
-  "comment": 22683,
-  "code": 179299},
+  "nFiles": 1207,
+  "blank": 14655,
+  "comment": 23372,
+  "code": 180004},
 "Python" :{
   "nFiles": 863,
   "blank": 30917,
@@ -54,7 +54,7 @@
 "Bourne Shell" :{
   "nFiles": 88,
   "blank": 749,
-  "comment": 1024,
+  "comment": 1025,
   "code": 4165},
 "SQL" :{
   "nFiles": 28,
@@ -167,7 +167,13 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 87288,
-  "comment": 230742,
-  "code": 599694,
-  "nFiles": 4316} }
+  "blank": 87376,
+  "comment": 231432,
+  "code": 600399,
+  "nFiles": 4317} }
+
+One or more files took longer to process than expected.
+Try rerunning without timeout guards by adding  --timeout 0
+to your command line arguments.  See the documentation on
+the --timeout switch for more information.
+
