@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 8.38768792152405,
-  "n_files"            : 4317,
-  "n_lines"            : 919207,
-  "files_per_second"   : 514.682954395804,
-  "lines_per_second"   : 109590.033463355},
+  "elapsed_seconds"    : 6.84354591369629,
+  "n_files"            : 4282,
+  "n_lines"            : 910918,
+  "files_per_second"   : 625.699024160888,
+  "lines_per_second"   : 133106.142851609},
 "TypeScript" :{
   "nFiles": 1207,
   "blank": 14655,
@@ -17,10 +17,10 @@
   "comment": 32294,
   "code": 163818},
 "Java" :{
-  "nFiles": 1219,
-  "blank": 24055,
-  "comment": 25396,
-  "code": 107966},
+  "nFiles": 1185,
+  "blank": 22955,
+  "comment": 24403,
+  "code": 102028},
 "Svelte" :{
   "nFiles": 106,
   "blank": 4809,
@@ -77,10 +77,10 @@
   "comment": 1277,
   "code": 2665},
 "Gradle" :{
-  "nFiles": 37,
-  "blank": 567,
-  "comment": 543,
-  "code": 2416},
+  "nFiles": 36,
+  "blank": 526,
+  "comment": 510,
+  "code": 2232},
 "GraphQL" :{
   "nFiles": 31,
   "blank": 105,
@@ -167,10 +167,10 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 87376,
-  "comment": 231432,
-  "code": 600399,
-  "nFiles": 4317} }
+  "blank": 86235,
+  "comment": 230406,
+  "code": 594277,
+  "nFiles": 4282} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0
