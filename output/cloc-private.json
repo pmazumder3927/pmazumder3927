@@ -1,16 +1,16 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.84354591369629,
+  "elapsed_seconds"    : 4.37674403190613,
   "n_files"            : 4282,
   "n_lines"            : 910918,
-  "files_per_second"   : 625.699024160888,
-  "lines_per_second"   : 133106.142851609},
+  "files_per_second"   : 978.352850608706,
+  "lines_per_second"   : 208126.861740024},
 "TypeScript" :{
   "nFiles": 1207,
   "blank": 14655,
-  "comment": 23372,
-  "code": 180004},
+  "comment": 22933,
+  "code": 180443},
 "Python" :{
   "nFiles": 863,
   "blank": 30917,
@@ -168,12 +168,6 @@
   "code": 0},
 "SUM": {
   "blank": 86235,
-  "comment": 230406,
-  "code": 594277,
+  "comment": 229967,
+  "code": 594716,
   "nFiles": 4282} }
-
-One or more files took longer to process than expected.
-Try rerunning without timeout guards by adding  --timeout 0
-to your command line arguments.  See the documentation on
-the --timeout switch for more information.
-
