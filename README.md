@@ -2,16 +2,16 @@
 
 <!-- TELEMETRY START -->
 <pre><code style="font-family: monospace; font-size: 14px;">
-2026-12-12 · telemetry
+2026-12-13 · telemetry
 
-  output        1,073,896 loc           public 45% · private 55%
-  past 7d       +24,277 / -12,324       net +11,953
+  output        479,180 loc             public 100% · private 0%
+  past 7d       +16,500 / -12,186       net +4,314
   lifetime      +46.2M / -6.3M
 
   recent focus (90d, by commits touching that language)
-  ts      ████████████████████    111
+  ts      ████████████████████    110
   js      ███████████████·····     31
-  py      ████████████········     18
+  py      █████████████·······     18
   tsx     ████████············      5
   shell   ███████·············      4
   java    ██████··············      3
@@ -24,7 +24,7 @@
   files/commit  6.3 avg                 p95 19, max 920
   commit streak 0 days                  longest ever: 9
 
-  active repos  2 of 76
+  active repos  1 of 76
   most-touched  openaim/src/main.ts (125×)
   favorite verb "update"                runner up: "feat"
 </code></pre>
