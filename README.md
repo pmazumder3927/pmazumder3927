@@ -5,29 +5,29 @@
     <td align="center" width="33%">
       <a href="https://openaim.pramit.gg"><img src="showcase/openaim.jpg" alt="openaim" /></a><br />
       <b><a href="https://openaim.pramit.gg">openaim</a></b><br />
-      <sub>2khz sub-tick webgpu aim trainer</sub>
+      <sub>webgpu aim trainer</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/pmazumder3927/nighthawk_rcs"><img src="showcase/nighthawk.jpg" alt="nighthawk_rcs" /></a><br />
       <b><a href="https://github.com/pmazumder3927/nighthawk_rcs">nighthawk_rcs</a></b><br />
-      <sub>echo 1 on a budget: radar cross-section sim + stealth shape optimizer</sub>
+      <sub>radar cross section sim. echo 1 on a budget</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/pmazumder3927/floorplan_opt"><img src="showcase/floorplan.jpg" alt="floorplan_opt" /></a><br />
       <b><a href="https://github.com/pmazumder3927/floorplan_opt">floorplan_opt</a></b><br />
-      <sub>one real apartment, modelled once in code, seven schemes</sub>
+      <sub>one real apartment, modelled in code</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/pmazumder3927/raccoon-diffusion"><img src="showcase/raccoon.jpg" alt="raccoon-diffusion" /></a><br />
       <b><a href="https://github.com/pmazumder3927/raccoon-diffusion">raccoon-diffusion</a></b><br />
-      <sub>tiny diffusion model that makes 64×64 raccoons (see below)</sub>
+      <sub>tiny diffusion model that makes raccoons (see below)</sub>
     </td>
     <td align="center">
       <a href="https://github.com/pmazumder3927/shot-sim"><img src="showcase/shotsim.jpg" alt="shot-sim" /></a><br />
       <b><a href="https://github.com/pmazumder3927/shot-sim">shot-sim</a></b><br />
-      <sub>shot solver for frc dual-turret robots</sub>
+      <sub>frc dual-turret shot solver</sub>
     </td>
     <td align="center">
       <a href="https://pramit.gg"><img src="showcase/pramitgg.jpg" alt="pramit.gg" /></a><br />
