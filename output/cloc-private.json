@@ -1,41 +1,41 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.68998599052429,
-  "n_files"            : 4282,
-  "n_lines"            : 910918,
-  "files_per_second"   : 640.061131079352,
-  "lines_per_second"   : 136161.421158464},
+  "elapsed_seconds"    : 7.59764790534973,
+  "n_files"            : 4351,
+  "n_lines"            : 895528,
+  "files_per_second"   : 572.677235666097,
+  "lines_per_second"   : 117869.110434748},
 "TypeScript" :{
-  "nFiles": 1207,
-  "blank": 14655,
-  "comment": 22933,
-  "code": 180443},
+  "nFiles": 1258,
+  "blank": 14905,
+  "comment": 24705,
+  "code": 193543},
 "Python" :{
-  "nFiles": 863,
-  "blank": 30917,
-  "comment": 32294,
-  "code": 163818},
+  "nFiles": 845,
+  "blank": 26955,
+  "comment": 25928,
+  "code": 155479},
 "Java" :{
   "nFiles": 1185,
   "blank": 22955,
   "comment": 24403,
   "code": 102028},
 "Svelte" :{
-  "nFiles": 106,
-  "blank": 4809,
-  "comment": 1020,
-  "code": 48812},
+  "nFiles": 130,
+  "blank": 3357,
+  "comment": 592,
+  "code": 37064},
 "JavaScript" :{
-  "nFiles": 233,
-  "blank": 3056,
-  "comment": 3178,
-  "code": 28568},
+  "nFiles": 270,
+  "blank": 3215,
+  "comment": 3314,
+  "code": 31333},
 "YAML" :{
-  "nFiles": 118,
-  "blank": 4132,
-  "comment": 475,
-  "code": 21035},
+  "nFiles": 98,
+  "blank": 4064,
+  "comment": 247,
+  "code": 20323},
 "Jupyter Notebook" :{
   "nFiles": 25,
   "blank": 0,
@@ -51,11 +51,6 @@
   "blank": 399,
   "comment": 389,
   "code": 6428},
-"Bourne Shell" :{
-  "nFiles": 88,
-  "blank": 749,
-  "comment": 1025,
-  "code": 4165},
 "SQL" :{
   "nFiles": 28,
   "blank": 395,
@@ -66,6 +61,11 @@
   "blank": 791,
   "comment": 782,
   "code": 3814},
+"Bourne Shell" :{
+  "nFiles": 82,
+  "blank": 676,
+  "comment": 902,
+  "code": 3704},
 "Rust" :{
   "nFiles": 10,
   "blank": 308,
@@ -91,11 +91,6 @@
   "blank": 213,
   "comment": 1,
   "code": 1215},
-"DOS Batch" :{
-  "nFiles": 11,
-  "blank": 245,
-  "comment": 24,
-  "code": 853},
 "XML" :{
   "nFiles": 21,
   "blank": 4,
@@ -105,27 +100,42 @@
   "nFiles": 38,
   "blank": 54,
   "comment": 0,
-  "code": 730},
+  "code": 727},
+"DOS Batch" :{
+  "nFiles": 10,
+  "blank": 216,
+  "comment": 20,
+  "code": 696},
 "TOML" :{
-  "nFiles": 14,
-  "blank": 64,
-  "comment": 25,
-  "code": 371},
+  "nFiles": 15,
+  "blank": 65,
+  "comment": 21,
+  "code": 378},
 "CMake" :{
   "nFiles": 9,
   "blank": 84,
   "comment": 118,
   "code": 370},
+"C#" :{
+  "nFiles": 1,
+  "blank": 16,
+  "comment": 9,
+  "code": 358},
+"JSON" :{
+  "nFiles": 4,
+  "blank": 0,
+  "comment": 0,
+  "code": 220},
 "make" :{
   "nFiles": 23,
-  "blank": 37,
-  "comment": 51,
-  "code": 158},
+  "blank": 40,
+  "comment": 52,
+  "code": 167},
 "Dockerfile" :{
-  "nFiles": 9,
-  "blank": 48,
-  "comment": 61,
-  "code": 138},
+  "nFiles": 6,
+  "blank": 43,
+  "comment": 60,
+  "code": 128},
 "Properties" :{
   "nFiles": 14,
   "blank": 0,
@@ -151,11 +161,6 @@
   "blank": 4,
   "comment": 0,
   "code": 28},
-"JSON" :{
-  "nFiles": 1,
-  "blank": 0,
-  "comment": 0,
-  "code": 23},
 "Kotlin" :{
   "nFiles": 1,
   "blank": 2,
@@ -167,7 +172,13 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 86235,
-  "comment": 229967,
-  "code": 594716,
-  "nFiles": 4282} }
+  "blank": 81075,
+  "comment": 224731,
+  "code": 589722,
+  "nFiles": 4351} }
+
+One or more files took longer to process than expected.
+Try rerunning without timeout guards by adding  --timeout 0
+to your command line arguments.  See the documentation on
+the --timeout switch for more information.
+

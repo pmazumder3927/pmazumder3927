@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 14.2945039272308,
-  "n_files"            : 3571,
-  "n_lines"            : 605235,
-  "files_per_second"   : 249.816294302966,
-  "lines_per_second"   : 42340.3990149694},
+  "elapsed_seconds"    : 14.7977361679077,
+  "n_files"            : 3591,
+  "n_lines"            : 615176,
+  "files_per_second"   : 242.672254678246,
+  "lines_per_second"   : 41572.3049133793},
 "Java" :{
   "nFiles": 1721,
   "blank": 32170,
@@ -27,10 +27,10 @@
   "comment": 0,
   "code": 79105},
 "Python" :{
-  "nFiles": 170,
-  "blank": 5694,
-  "comment": 6598,
-  "code": 24112},
+  "nFiles": 199,
+  "blank": 7706,
+  "comment": 8971,
+  "code": 30687},
 "C#" :{
   "nFiles": 135,
   "blank": 1772,
@@ -41,11 +41,6 @@
   "blank": 936,
   "comment": 553,
   "code": 4908},
-"XML" :{
-  "nFiles": 102,
-  "blank": 1,
-  "comment": 0,
-  "code": 3392},
 "YAML" :{
   "nFiles": 41,
   "blank": 536,
@@ -56,6 +51,11 @@
   "blank": 735,
   "comment": 861,
   "code": 3200},
+"XML" :{
+  "nFiles": 97,
+  "blank": 1,
+  "comment": 0,
+  "code": 3172},
 "PHP" :{
   "nFiles": 18,
   "blank": 321,
@@ -71,31 +71,26 @@
   "blank": 223,
   "comment": 97,
   "code": 1351},
+"Text" :{
+  "nFiles": 57,
+  "blank": 176,
+  "comment": 0,
+  "code": 1141},
 "Bourne Shell" :{
   "nFiles": 12,
   "blank": 282,
   "comment": 680,
   "code": 1139},
-"Text" :{
-  "nFiles": 56,
-  "blank": 176,
-  "comment": 0,
-  "code": 1134},
 "DOS Batch" :{
-  "nFiles": 18,
-  "blank": 358,
-  "comment": 32,
-  "code": 1066},
+  "nFiles": 15,
+  "blank": 332,
+  "comment": 30,
+  "code": 983},
 "C++" :{
   "nFiles": 4,
   "blank": 217,
   "comment": 123,
   "code": 871},
-"MSBuild script" :{
-  "nFiles": 1,
-  "blank": 0,
-  "comment": 7,
-  "code": 668},
 "C" :{
   "nFiles": 13,
   "blank": 169,
@@ -136,11 +131,6 @@
   "blank": 0,
   "comment": 0,
   "code": 46},
-"Visual Studio Solution" :{
-  "nFiles": 1,
-  "blank": 1,
-  "comment": 1,
-  "code": 18},
 "Markdown" :{
   "nFiles": 1,
   "blank": 8,
@@ -152,7 +142,7 @@
   "comment": 28,
   "code": 14},
 "SUM": {
-  "blank": 55751,
-  "comment": 70304,
-  "code": 479180,
-  "nFiles": 3571} }
+  "blank": 57736,
+  "comment": 72667,
+  "code": 484773,
+  "nFiles": 3591} }

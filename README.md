@@ -39,29 +39,29 @@
 
 <!-- TELEMETRY START -->
 <pre><code style="font-family: monospace; font-size: 14px;">
-2026-12-14 · telemetry
+2026-12-15 · telemetry
 
-  output        1,073,896 loc           public 45% · private 55%
-  past 7d       +14,378 / -10,746       net +3,632
-  lifetime      +46.2M / -6.3M
+  output        484,773 loc             public 100% · private 0%
+  past 7d       +130,580 / -111,117     net +19,463
+  lifetime      +46.3M / -6.4M
 
   recent focus (90d, by commits touching that language)
-  ts      ████████████████████    110
-  js      ███████████████·····     31
-  py      █████████████·······     18
-  tsx     ████████············      5
-  shell   ███████·············      4
+  ts      ████████████████████    132
+  py      █████████████████···     56
+  js      ████████████████····     55
+  tsx     ████████████········     18
+  svelte  ████████████········     17
+  shell   █████████···········      7
+  cs      ████████············      6
   java    ██████··············      3
-  sql     ███·················      1
-  svelte  ███·················      1
 
-  peak hour     01:00 UTC               48% past sunset (20:00–06:00)
-  cadence       1d 3h avg gap           longest: 588d 14h
-  weekend share 27%                     sat 55% / sun 45%
-  files/commit  6.3 avg                 p95 19, max 920
-  commit streak 0 days                  longest ever: 9
+  peak hour     00:00 UTC               49% past sunset (20:00–06:00)
+  cadence       1d 2h avg gap           longest: 588d 14h
+  weekend share 26%                     sat 54% / sun 46%
+  files/commit  6.7 avg                 p95 21, max 920
+  commit streak 2 days                  longest ever: 9
 
-  active repos  1 of 76
+  active repos  29 of 76
   most-touched  openaim/src/main.ts (125×)
   favorite verb "update"                runner up: "feat"
 </code></pre>
