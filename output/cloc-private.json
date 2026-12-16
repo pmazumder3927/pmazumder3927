@@ -1,36 +1,36 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 7.59764790534973,
-  "n_files"            : 4351,
-  "n_lines"            : 895528,
-  "files_per_second"   : 572.677235666097,
-  "lines_per_second"   : 117869.110434748},
+  "elapsed_seconds"    : 5.63461112976074,
+  "n_files"            : 4360,
+  "n_lines"            : 896735,
+  "files_per_second"   : 773.788980213997,
+  "lines_per_second"   : 159147.62870922},
 "TypeScript" :{
-  "nFiles": 1258,
-  "blank": 14905,
-  "comment": 24705,
-  "code": 193543},
+  "nFiles": 1259,
+  "blank": 14911,
+  "comment": 24716,
+  "code": 193686},
 "Python" :{
-  "nFiles": 845,
-  "blank": 26955,
-  "comment": 25928,
-  "code": 155479},
+  "nFiles": 848,
+  "blank": 27091,
+  "comment": 25985,
+  "code": 157149},
 "Java" :{
-  "nFiles": 1185,
-  "blank": 22955,
-  "comment": 24403,
-  "code": 102028},
+  "nFiles": 1186,
+  "blank": 22974,
+  "comment": 23502,
+  "code": 102042},
 "Svelte" :{
-  "nFiles": 130,
-  "blank": 3357,
-  "comment": 592,
-  "code": 37064},
+  "nFiles": 132,
+  "blank": 3413,
+  "comment": 600,
+  "code": 37567},
 "JavaScript" :{
-  "nFiles": 270,
-  "blank": 3215,
-  "comment": 3314,
-  "code": 31333},
+  "nFiles": 272,
+  "blank": 3176,
+  "comment": 3266,
+  "code": 30986},
 "YAML" :{
   "nFiles": 98,
   "blank": 4064,
@@ -78,9 +78,9 @@
   "code": 2665},
 "Gradle" :{
   "nFiles": 36,
-  "blank": 526,
-  "comment": 510,
-  "code": 2232},
+  "blank": 525,
+  "comment": 480,
+  "code": 2179},
 "GraphQL" :{
   "nFiles": 31,
   "blank": 105,
@@ -135,7 +135,7 @@
   "nFiles": 6,
   "blank": 43,
   "comment": 60,
-  "code": 128},
+  "code": 131},
 "Properties" :{
   "nFiles": 14,
   "blank": 0,
@@ -172,10 +172,10 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 81075,
-  "comment": 224731,
-  "code": 589722,
-  "nFiles": 4351} }
+  "blank": 81252,
+  "comment": 223828,
+  "code": 591655,
+  "nFiles": 4360} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0

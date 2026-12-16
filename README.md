@@ -39,19 +39,19 @@
 
 <!-- TELEMETRY START -->
 <pre><code style="font-family: monospace; font-size: 14px;">
-2026-12-15 · telemetry
+2026-12-16 · telemetry
 
   output        484,773 loc             public 100% · private 0%
-  past 7d       +130,580 / -111,117     net +19,463
+  past 7d       +121,176 / -103,947     net +17,229
   lifetime      +46.3M / -6.4M
 
   recent focus (90d, by commits touching that language)
-  ts      ████████████████████    132
-  py      █████████████████···     56
-  js      ████████████████····     55
-  tsx     ████████████········     18
-  svelte  ████████████········     17
-  shell   █████████···········      7
+  ts      ████████████████████    139
+  py      █████████████████···     62
+  js      █████████████████···     59
+  tsx     █████████████·······     22
+  svelte  █████████████·······     22
+  shell   ████████············      7
   cs      ████████············      6
   java    ██████··············      3
 
@@ -59,7 +59,7 @@
   cadence       1d 2h avg gap           longest: 588d 14h
   weekend share 26%                     sat 54% / sun 46%
   files/commit  6.7 avg                 p95 21, max 920
-  commit streak 2 days                  longest ever: 9
+  commit streak 3 days                  longest ever: 9
 
   active repos  29 of 76
   most-touched  openaim/src/main.ts (125×)
