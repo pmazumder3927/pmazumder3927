@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 5.63461112976074,
+  "elapsed_seconds"    : 6.48274612426758,
   "n_files"            : 4360,
-  "n_lines"            : 896735,
-  "files_per_second"   : 773.788980213997,
-  "lines_per_second"   : 159147.62870922},
+  "n_lines"            : 897147,
+  "files_per_second"   : 672.554487932009,
+  "lines_per_second"   : 138389.963574481},
 "TypeScript" :{
   "nFiles": 1259,
   "blank": 14911,
@@ -18,9 +18,9 @@
   "code": 157149},
 "Java" :{
   "nFiles": 1186,
-  "blank": 22974,
-  "comment": 23502,
-  "code": 102042},
+  "blank": 23008,
+  "comment": 23661,
+  "code": 102261},
 "Svelte" :{
   "nFiles": 132,
   "blank": 3413,
@@ -172,9 +172,9 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 81252,
-  "comment": 223828,
-  "code": 591655,
+  "blank": 81286,
+  "comment": 223987,
+  "code": 591874,
   "nFiles": 4360} }
 
 One or more files took longer to process than expected.
