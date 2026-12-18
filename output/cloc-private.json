@@ -1,41 +1,41 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.48274612426758,
-  "n_files"            : 4360,
-  "n_lines"            : 897147,
-  "files_per_second"   : 672.554487932009,
-  "lines_per_second"   : 138389.963574481},
+  "elapsed_seconds"    : 7.86038112640381,
+  "n_files"            : 4569,
+  "n_lines"            : 938977,
+  "files_per_second"   : 581.269524533902,
+  "lines_per_second"   : 119456.930255695},
 "TypeScript" :{
-  "nFiles": 1259,
-  "blank": 14911,
-  "comment": 24716,
-  "code": 193686},
+  "nFiles": 1273,
+  "blank": 15023,
+  "comment": 24573,
+  "code": 197141},
 "Python" :{
-  "nFiles": 848,
-  "blank": 27091,
-  "comment": 25985,
-  "code": 157149},
+  "nFiles": 1023,
+  "blank": 30451,
+  "comment": 27383,
+  "code": 187466},
 "Java" :{
   "nFiles": 1186,
   "blank": 23008,
   "comment": 23661,
   "code": 102261},
 "Svelte" :{
-  "nFiles": 132,
-  "blank": 3413,
-  "comment": 600,
-  "code": 37567},
+  "nFiles": 137,
+  "blank": 3435,
+  "comment": 607,
+  "code": 39047},
 "JavaScript" :{
-  "nFiles": 272,
-  "blank": 3176,
-  "comment": 3266,
-  "code": 30986},
+  "nFiles": 283,
+  "blank": 3226,
+  "comment": 3296,
+  "code": 32558},
 "YAML" :{
   "nFiles": 98,
-  "blank": 4064,
-  "comment": 247,
-  "code": 20323},
+  "blank": 4065,
+  "comment": 248,
+  "code": 20357},
 "Jupyter Notebook" :{
   "nFiles": 25,
   "blank": 0,
@@ -91,16 +91,16 @@
   "blank": 213,
   "comment": 1,
   "code": 1215},
+"Text" :{
+  "nFiles": 42,
+  "blank": 54,
+  "comment": 0,
+  "code": 818},
 "XML" :{
   "nFiles": 21,
   "blank": 4,
   "comment": 46,
   "code": 809},
-"Text" :{
-  "nFiles": 38,
-  "blank": 54,
-  "comment": 0,
-  "code": 727},
 "DOS Batch" :{
   "nFiles": 10,
   "blank": 216,
@@ -120,12 +120,12 @@
   "nFiles": 1,
   "blank": 16,
   "comment": 9,
-  "code": 358},
+  "code": 359},
 "JSON" :{
   "nFiles": 4,
   "blank": 0,
   "comment": 0,
-  "code": 220},
+  "code": 231},
 "make" :{
   "nFiles": 23,
   "blank": 40,
@@ -133,9 +133,9 @@
   "code": 167},
 "Dockerfile" :{
   "nFiles": 6,
-  "blank": 43,
-  "comment": 60,
-  "code": 131},
+  "blank": 45,
+  "comment": 61,
+  "code": 159},
 "Properties" :{
   "nFiles": 14,
   "blank": 0,
@@ -172,10 +172,10 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 81286,
-  "comment": 223987,
-  "code": 591874,
-  "nFiles": 4360} }
+  "blank": 84833,
+  "comment": 225281,
+  "code": 628863,
+  "nFiles": 4569} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0
