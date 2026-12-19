@@ -1,36 +1,36 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 7.86038112640381,
-  "n_files"            : 4569,
-  "n_lines"            : 938977,
-  "files_per_second"   : 581.269524533902,
-  "lines_per_second"   : 119456.930255695},
+  "elapsed_seconds"    : 9.92078900337219,
+  "n_files"            : 4577,
+  "n_lines"            : 938996,
+  "files_per_second"   : 461.354434455185,
+  "lines_per_second"   : 94649.3267502035},
 "TypeScript" :{
-  "nFiles": 1273,
-  "blank": 15023,
-  "comment": 24573,
-  "code": 197141},
+  "nFiles": 1278,
+  "blank": 15048,
+  "comment": 25019,
+  "code": 197417},
 "Python" :{
-  "nFiles": 1023,
-  "blank": 30451,
-  "comment": 27383,
-  "code": 187466},
+  "nFiles": 1024,
+  "blank": 30510,
+  "comment": 27427,
+  "code": 187924},
 "Java" :{
   "nFiles": 1186,
-  "blank": 23008,
-  "comment": 23661,
-  "code": 102261},
+  "blank": 23013,
+  "comment": 22221,
+  "code": 102392},
 "Svelte" :{
-  "nFiles": 137,
-  "blank": 3435,
-  "comment": 607,
-  "code": 39047},
+  "nFiles": 138,
+  "blank": 3365,
+  "comment": 609,
+  "code": 38812},
 "JavaScript" :{
-  "nFiles": 283,
-  "blank": 3226,
-  "comment": 3296,
-  "code": 32558},
+  "nFiles": 284,
+  "blank": 3243,
+  "comment": 3302,
+  "code": 32853},
 "YAML" :{
   "nFiles": 98,
   "blank": 4065,
@@ -172,10 +172,10 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 84833,
-  "comment": 225281,
-  "code": 628863,
-  "nFiles": 4569} }
+  "blank": 84869,
+  "comment": 224339,
+  "code": 629788,
+  "nFiles": 4577} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0
