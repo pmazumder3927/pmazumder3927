@@ -39,10 +39,10 @@
 
 <!-- TELEMETRY START -->
 <pre><code style="font-family: monospace; font-size: 14px;">
-2026-12-19 · telemetry
+2026-12-20 · telemetry
 
   output        484,773 loc             public 100% · private 0%
-  past 7d       +178,840 / -119,591     net +59,249
+  past 7d       +179,003 / -119,283     net +59,720
   lifetime      +46.4M / -6.4M
 
   recent focus (90d, by commits touching that language)
@@ -59,7 +59,7 @@
   cadence       1d 2h avg gap           longest: 588d 14h
   weekend share 26%                     sat 54% / sun 46%
   files/commit  6.9 avg                 p95 22, max 920
-  commit streak 5 days                  longest ever: 9
+  commit streak 0 days                  longest ever: 9
 
   active repos  30 of 76
   most-touched  openaim/src/main.ts (126×)
