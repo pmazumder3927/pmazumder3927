@@ -39,10 +39,10 @@
 
 <!-- TELEMETRY START -->
 <pre><code style="font-family: monospace; font-size: 14px;">
-2026-12-21 · telemetry
+2026-12-22 · telemetry
 
-  output        484,773 loc             public 100% · private 0%
-  past 7d       +178,737 / -119,260     net +59,477
+  output        1,116,897 loc           public 43% · private 57%
+  past 7d       +104,071 / -59,374      net +44,697
   lifetime      +46.4M / -6.4M
 
   recent focus (90d, by commits touching that language)
