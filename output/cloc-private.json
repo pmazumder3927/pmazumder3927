@@ -1,40 +1,40 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 5.65472817420959,
-  "n_files"            : 4577,
-  "n_lines"            : 938996,
-  "files_per_second"   : 809.411143912282,
-  "lines_per_second"   : 166055.01998887},
+  "elapsed_seconds"    : 8.85531091690063,
+  "n_files"            : 4639,
+  "n_lines"            : 936523,
+  "files_per_second"   : 523.866416835385,
+  "lines_per_second"   : 105758.341947386},
 "TypeScript" :{
-  "nFiles": 1278,
-  "blank": 15048,
-  "comment": 23417,
-  "code": 199019},
+  "nFiles": 1281,
+  "blank": 15065,
+  "comment": 25044,
+  "code": 197363},
 "Python" :{
-  "nFiles": 1024,
-  "blank": 30510,
-  "comment": 27427,
-  "code": 187924},
+  "nFiles": 1037,
+  "blank": 30910,
+  "comment": 27787,
+  "code": 189742},
 "Java" :{
   "nFiles": 1186,
   "blank": 23013,
   "comment": 22221,
   "code": 102392},
-"Svelte" :{
-  "nFiles": 138,
-  "blank": 3365,
-  "comment": 609,
-  "code": 38812},
 "JavaScript" :{
-  "nFiles": 284,
-  "blank": 3243,
-  "comment": 3302,
-  "code": 32853},
+  "nFiles": 309,
+  "blank": 3616,
+  "comment": 4012,
+  "code": 35989},
+"Svelte" :{
+  "nFiles": 159,
+  "blank": 2469,
+  "comment": 900,
+  "code": 30157},
 "YAML" :{
   "nFiles": 98,
   "blank": 4065,
-  "comment": 248,
+  "comment": 250,
   "code": 20357},
 "Jupyter Notebook" :{
   "nFiles": 25,
@@ -64,7 +64,7 @@
 "Bourne Shell" :{
   "nFiles": 82,
   "blank": 676,
-  "comment": 902,
+  "comment": 901,
   "code": 3704},
 "Rust" :{
   "nFiles": 10,
@@ -135,7 +135,7 @@
   "nFiles": 6,
   "blank": 45,
   "comment": 61,
-  "code": 159},
+  "code": 160},
 "Properties" :{
   "nFiles": 14,
   "blank": 0,
@@ -172,7 +172,13 @@
   "comment": 45,
   "code": 0},
 "SUM": {
-  "blank": 84869,
-  "comment": 222737,
-  "code": 631390,
-  "nFiles": 4577} }
+  "blank": 84763,
+  "comment": 225726,
+  "code": 626034,
+  "nFiles": 4639} }
+
+One or more files took longer to process than expected.
+Try rerunning without timeout guards by adding  --timeout 0
+to your command line arguments.  See the documentation on
+the --timeout switch for more information.
+
