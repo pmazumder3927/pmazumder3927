@@ -1,26 +1,26 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 8.22596287727356,
-  "n_files"            : 4782,
-  "n_lines"            : 951977,
-  "files_per_second"   : 581.330121633732,
-  "lines_per_second"   : 115728.336512446},
+  "elapsed_seconds"    : 6.13267397880554,
+  "n_files"            : 4810,
+  "n_lines"            : 958235,
+  "files_per_second"   : 784.323447915756,
+  "lines_per_second"   : 156250.764888473},
+"Python" :{
+  "nFiles": 1083,
+  "blank": 32115,
+  "comment": 29790,
+  "code": 193593},
 "TypeScript" :{
   "nFiles": 1270,
   "blank": 14996,
-  "comment": 24936,
-  "code": 191332},
-"Python" :{
-  "nFiles": 1057,
-  "blank": 31350,
-  "comment": 28330,
-  "code": 189625},
+  "comment": 24497,
+  "code": 191771},
 "Java" :{
   "nFiles": 1312,
   "blank": 24947,
-  "comment": 26257,
-  "code": 117979},
+  "comment": 26254,
+  "code": 117975},
 "JavaScript" :{
   "nFiles": 308,
   "blank": 3513,
@@ -52,10 +52,10 @@
   "comment": 389,
   "code": 6428},
 "Bourne Shell" :{
-  "nFiles": 84,
+  "nFiles": 85,
   "blank": 741,
-  "comment": 1109,
-  "code": 4290},
+  "comment": 1116,
+  "code": 4310},
 "SQL" :{
   "nFiles": 28,
   "blank": 395,
@@ -172,15 +172,15 @@
   "comment": 0,
   "code": 4},
 "Snakemake" :{
-  "nFiles": 1,
+  "nFiles": 2,
   "blank": 0,
-  "comment": 45,
+  "comment": 90,
   "code": 0},
 "SUM": {
-  "blank": 87039,
-  "comment": 230455,
-  "code": 634483,
-  "nFiles": 4782} }
+  "blank": 87804,
+  "comment": 231525,
+  "code": 638906,
+  "nFiles": 4810} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0
