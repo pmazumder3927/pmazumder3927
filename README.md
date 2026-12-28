@@ -39,7 +39,7 @@
 
 <!-- TELEMETRY START -->
 <pre><code style="font-family: monospace; font-size: 14px;">
-2026-12-27 · telemetry
+2026-12-28 · telemetry
 
   output        486,073 loc             public 100% · private 0%
   past 7d       +63,429 / -38,553       net +24,876
