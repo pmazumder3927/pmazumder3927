@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 8.37199521064758,
-  "n_files"            : 4810,
-  "n_lines"            : 958235,
-  "files_per_second"   : 574.53449016342,
-  "lines_per_second"   : 114457.184445269},
+  "elapsed_seconds"    : 7.01644587516785,
+  "n_files"            : 4813,
+  "n_lines"            : 958742,
+  "files_per_second"   : 685.959827187417,
+  "lines_per_second"   : 136642.114406258},
 "Python" :{
   "nFiles": 1083,
   "blank": 32115,
@@ -17,10 +17,10 @@
   "comment": 24497,
   "code": 191771},
 "Java" :{
-  "nFiles": 1312,
-  "blank": 24947,
-  "comment": 26254,
-  "code": 117975},
+  "nFiles": 1315,
+  "blank": 24997,
+  "comment": 26306,
+  "code": 118380},
 "JavaScript" :{
   "nFiles": 308,
   "blank": 3513,
@@ -177,10 +177,10 @@
   "comment": 90,
   "code": 0},
 "SUM": {
-  "blank": 87804,
-  "comment": 231525,
-  "code": 638906,
-  "nFiles": 4810} }
+  "blank": 87854,
+  "comment": 231577,
+  "code": 639311,
+  "nFiles": 4813} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0
