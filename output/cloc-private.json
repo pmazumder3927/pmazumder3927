@@ -1,26 +1,26 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.14565277099609,
-  "n_files"            : 4813,
-  "n_lines"            : 958742,
-  "files_per_second"   : 783.155212203748,
-  "lines_per_second"   : 156003.281624485},
+  "elapsed_seconds"    : 6.34948778152466,
+  "n_files"            : 4821,
+  "n_lines"            : 972744,
+  "files_per_second"   : 759.273844738759,
+  "lines_per_second"   : 153200.389302335},
 "Python" :{
-  "nFiles": 1083,
-  "blank": 32115,
-  "comment": 29790,
-  "code": 193593},
+  "nFiles": 1087,
+  "blank": 32254,
+  "comment": 29868,
+  "code": 194344},
 "TypeScript" :{
   "nFiles": 1270,
   "blank": 14996,
   "comment": 24497,
   "code": 191771},
 "Java" :{
-  "nFiles": 1315,
-  "blank": 24997,
-  "comment": 26306,
-  "code": 118380},
+  "nFiles": 1317,
+  "blank": 25014,
+  "comment": 26357,
+  "code": 118467},
 "JavaScript" :{
   "nFiles": 308,
   "blank": 3513,
@@ -32,10 +32,15 @@
   "comment": 884,
   "code": 29464},
 "YAML" :{
-  "nFiles": 98,
+  "nFiles": 99,
   "blank": 4067,
   "comment": 255,
-  "code": 20390},
+  "code": 20413},
+"XML" :{
+  "nFiles": 22,
+  "blank": 4,
+  "comment": 47,
+  "code": 13647},
 "Jupyter Notebook" :{
   "nFiles": 25,
   "blank": 0,
@@ -78,9 +83,9 @@
   "code": 2665},
 "Gradle" :{
   "nFiles": 38,
-  "blank": 563,
-  "comment": 531,
-  "code": 2435},
+  "blank": 564,
+  "comment": 535,
+  "code": 2447},
 "GraphQL" :{
   "nFiles": 31,
   "blank": 105,
@@ -96,11 +101,6 @@
   "blank": 55,
   "comment": 0,
   "code": 847},
-"XML" :{
-  "nFiles": 21,
-  "blank": 4,
-  "comment": 46,
-  "code": 809},
 "DOS Batch" :{
   "nFiles": 11,
   "blank": 237,
@@ -177,10 +177,10 @@
   "comment": 90,
   "code": 0},
 "SUM": {
-  "blank": 87854,
-  "comment": 231577,
-  "code": 639311,
-  "nFiles": 4813} }
+  "blank": 88011,
+  "comment": 231711,
+  "code": 653022,
+  "nFiles": 4821} }
 
 One or more files took longer to process than expected.
 Try rerunning without timeout guards by adding  --timeout 0
